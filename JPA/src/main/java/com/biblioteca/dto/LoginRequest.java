@@ -7,6 +7,8 @@ import lombok.Setter;
 @Setter
 public class LoginRequest {
 
+    private String cpf;
+    private String senha;
 
 
 }

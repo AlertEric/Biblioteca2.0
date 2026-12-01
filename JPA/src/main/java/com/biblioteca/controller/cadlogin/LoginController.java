@@ -1,19 +1,22 @@
 package com.biblioteca.controller.cadlogin;
-import com.biblioteca.model.usuario.Usuarios;
+
+import com.biblioteca.dto.LoginRequest;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.stereotype.Service;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 
-import java.util.Scanner;
 
-@Service
+@RestController
+@RequestMapping("/login")
 public class LoginController {
-    public LoginController() {
-    }
 
-     Usuarios usuario;
-    public void loginUsuario(){
-        Scanner scanner= new Scanner(System.in);
+    @PostMapping
+    public ResponseEntity<Void> loginUsuario(@RequestBody LoginRequest login){
+
         final Logger LOGGER =LoggerFactory.getLogger(LoginController.class);
 
         LOGGER.info("Digite seu Login");
@@ -23,6 +26,10 @@ public class LoginController {
 
 
 
+    }
+
+
+    public LoginController() {
     }
     
 }

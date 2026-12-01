@@ -4,7 +4,7 @@ package com.biblioteca.controller.cadlogin;
 import com.biblioteca.dto.CadastroRequest;
 import com.biblioteca.model.usuario.Usuarios;
 import com.biblioteca.service.CadastroService.CadastroService;
-import com.biblioteca.service.ValidacaoSevice.Email.ValidaEmail;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -23,10 +23,9 @@ public final class CadController {
 
         final Logger LOGGER = LoggerFactory.getLogger(CadController.class);
 
-        Usuarios usuarios = new Usuarios();
 
         boolean resultEmail;
-        resultEmail = Ver;
+        resultEmail = serviceCad.testeValidaEmail();
 
         boolean resultSenha;
         resultSenha = serviceCad.METODO_VALIDA_SENHA(cadastro);

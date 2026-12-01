@@ -3,7 +3,7 @@ package com.biblioteca.service.ValidacaoSevice.Email;
 
 import com.biblioteca.dto.CadastroRequest;
 
-import lombok.NonNull;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
@@ -11,11 +11,11 @@ import org.springframework.stereotype.Service;
 import java.util.Objects;
 
 @Service
-public class ValidaEmailCadImpl implements ValidaEmail {
+public abstract class ValidaEmailCadImpl implements ValidaEmail {
 
 
     @Override
-    public boolean METODO_VALIDA_EMAIL(@NonNull CadastroRequest cadastro) {
+    public boolean METODO_VALIDA_EMAIL( CadastroRequest cadastro) {
         boolean result;
 
         final Logger LOGGER = LoggerFactory.getLogger(ValidaEmailCadImpl.class);
@@ -28,6 +28,8 @@ public class ValidaEmailCadImpl implements ValidaEmail {
         }
         return result;
     }
+
+
 
 public ValidaEmailCadImpl(){
 

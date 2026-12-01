@@ -12,7 +12,6 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
-import java.util.Map;
 import java.util.Objects;
 
 
@@ -20,12 +19,6 @@ import java.util.Objects;
 @Service
 public class CadastroServiceImpl implements CadastroService {
 
-
-
-    @Override
-    public Map<Boolean,ValidaEmail > VALIDA_EMAIL_MAP(){
-        return verificaEmail.METODO_VALIDA_EMAIL( cadastro);
-    }
 
     @Override
     public void METODO_CADASTRA_USUARIO_BANCO(CadastroRequest cadastro ) {
@@ -67,18 +60,15 @@ public class CadastroServiceImpl implements CadastroService {
         return result;
     }
 
-
     @Override
-    public boolean METODO_VALIDA_CPF(@NonNull CadastroRequest cadastro){
-        boolean result;
-        result = Objects.compare(cadastro.getCpf(), me)
-
-        return result;
+    public boolean testeValidaEmail(){
+       return verificaEmail.METODO_VALIDA_EMAIL();
     }
+
 
     private final UsuarioRepository dados;
     private  final Usuarios usuarios;
-    private ValidaEmail verificaEmail;
+    private final ValidaEmail verificaEmail;
 
     public CadastroServiceImpl(UsuarioRepository dadosUsuario, Usuarios objetoUsuarios, ValidaEmail DadosEmail){
     dados = dadosUsuario;
