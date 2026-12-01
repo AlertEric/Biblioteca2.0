@@ -29,13 +29,16 @@ Java e o ecossistema Spring.
 ### _Dependencias:_
 * Spring Boot
 * Spring Data JPA
+* Spring Security
 * mySQL
+* JSON
+* Angular
 
 ## Proximas Atualizações 
 
 * Terminar de subir projeto (conexão com servido web)
 * Criar tela para acesso web(Angular)
-* inserir metodo de pagramento(Via API)
+* inserir metodo de pagramento(Via gateway)
 
 
 ### Caros não passei informações de senhas ou servidor por quesitos de segurança! toda a conexão é feita via autenticação de chave!
